@@ -1,0 +1,19 @@
+<section class="gallery">
+
+<h2>
+Political Photo Gallery
+</h2>
+
+
+<div class="gallery-grid">
+
+<img src="images/news1.jpg">
+
+<img src="images/news2.jpg">
+
+<img src="images/news3.jpg">
+
+</div>
+
+
+</section>

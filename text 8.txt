@@ -1,0 +1,15 @@
+<div class="card">
+
+<img src="images/news1.jpg">
+
+<h3>
+<a href="articles/launch.html">
+POLITICAL UPDATES: Your Trusted Platform for Political News and Analysis
+</a>
+</h3>
+
+<p>
+Breaking news, political updates, elections and governance reports.
+</p>
+
+</div>

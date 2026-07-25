@@ -1,0 +1,80 @@
+.top-story {
+
+background:#071b3a;
+color:white;
+padding:60px 8%;
+margin-top:30px;
+
+}
+
+
+.badge {
+
+background:#b30000;
+padding:8px 15px;
+font-size:14px;
+font-weight:bold;
+
+}
+
+
+.top-story h1 {
+
+font-size:40px;
+margin:20px 0;
+
+}
+
+
+.top-story a {
+
+color:#d4af37;
+font-weight:bold;
+text-decoration:none;
+
+}
+
+
+
+.trending {
+
+padding:50px 8%;
+
+}
+
+
+.trending li {
+
+padding:15px;
+border-bottom:1px solid #ddd;
+
+font-size:18px;
+
+}
+
+
+
+.newsletter {
+
+background:#f4f4f4;
+padding:50px 8%;
+text-align:center;
+
+}
+
+
+.newsletter input {
+
+padding:15px;
+width:300px;
+max-width:90%;
+
+}
+
+
+.newsletter button {
+
+background:#071b3a;
+color:white;
+
+}

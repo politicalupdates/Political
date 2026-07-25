@@ -1,0 +1,93 @@
+.article-page {
+
+padding:60px 8%;
+max-width:1000px;
+margin:auto;
+
+}
+
+
+
+.article-category {
+
+background:#b30000;
+color:white;
+padding:8px 15px;
+font-weight:bold;
+
+}
+
+
+
+.article-page h1 {
+
+font-size:45px;
+margin:25px 0;
+color:#071b3a;
+
+}
+
+
+
+.article-meta {
+
+display:flex;
+gap:20px;
+color:#666;
+margin-bottom:30px;
+
+}
+
+
+
+.article-image {
+
+width:100%;
+height:450px;
+object-fit:cover;
+border-radius:10px;
+
+}
+
+
+
+.article-content {
+
+font-size:20px;
+line-height:1.8;
+margin-top:30px;
+
+}
+
+
+
+.share-buttons a {
+
+display:inline-block;
+margin:10px;
+padding:12px 20px;
+background:#071b3a;
+color:white;
+text-decoration:none;
+border-radius:5px;
+
+}
+
+
+
+@media(max-width:700px){
+
+.article-page h1{
+
+font-size:30px;
+
+}
+
+
+.article-image{
+
+height:250px;
+
+}
+
+}
